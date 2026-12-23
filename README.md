@@ -38,11 +38,10 @@ Este repositório organiza todos os projetos, anotações e trabalhos realizados
 - Ciência de dados
 - Estagio
 - Projetos praticos
-- Ministrar palestras de DevOps
 
 ### TCC
 
-Aplicação prática dos conceitos de arquitetura moderna com foco em sistemas distribuídos e machine learning para diagnósticos médicos. O projeto compara diferentes abordagens arquiteturais em um cenário real de alta complexidade computacional.
+**Arquitetura e MLOps para Classificação de Imagens de RM no Diagnóstico da Doença de Parkinson** (2025, orientação de Rodolfo Souza Frutuoso). Plataforma BrigidAI em C#/.NET com ML.NET e ResNet50 para classificação de imagens de ressonância magnética, com pipeline de MLOps — prova de conceito sem validação clínica.
 
 
 ### 🧠 Componentes Principais
